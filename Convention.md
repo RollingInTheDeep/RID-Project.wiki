@@ -12,6 +12,7 @@
 - 가능한 명사를 사용한다.
 - 복수의 경우 복수형 명사를 사용한다.
 - boolean 형을 갖는 변수는 앞에 is를 붙인다.
+- 약어를 사용하지 않는다.
 
 ### 함수명
 
@@ -42,11 +43,13 @@
 - ```feature/{issue-number}-{desc..}```
 - branch는 camelCase로 작성한다.
 - Pull Request는 Merge 전 Reviewer의 approve가 필요하다.
-- feature -> dev -> master
+- feature -> dev -> main
 
 ## 👶 Code
-- VS Code의 eslint와 prettier extention을 활용한다.
+- Android Lint를 활용한다.
 - 버그가 있으면 커밋할 수 없다.
-- 한 메서드에 오직 한 단계의 들여쓰기를 하기위해 노력한다.
-- else 예약어는 금지한다.
-- 상수는 별도의 파일로 분리해서 작성한다.
+- import를 정규화한다. 
+> import foo.* (x) <br>
+> import foo.bar (o)
+- 변수 범위는 명확하게 제한한다.
+- 예외를 무시할 경우 주석으로 이유를 남긴다.
