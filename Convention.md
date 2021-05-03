@@ -1,10 +1,11 @@
 ## 🤗 Naming
 ### 파일명
 
-- 파일명은 기본적으로 PascalCase로 작성한다.
-- 컴포넌트 파일명과 style 파일명은 같다.
-
-예시: MainPage.js, MainPage.module.scss
+- LAYOUTS :  WHAT_WHERE.XML / e.g. activity_main.xml
+- STRINGS : WHERE_DESCRIPTION / e.g. main_intro, all_done
+- DRAWABLES : WHERE_DESCRIPTION_SIZE / e.g. main_background
+- IDS : WHAT_WHERE_DESCRIPTION / e.g. linearylayout_main_framentcontainer
+- DIMENSIONS : WHAT_WHERE_DESCRIPTION_SIZE / e.g. keyline_all_text
 
 ### 변수명
 
@@ -53,3 +54,4 @@
 > import foo.bar (o)
 - 변수 범위는 명확하게 제한한다.
 - 예외를 무시할 경우 주석으로 이유를 남긴다.
+- 들여쓰기는 4칸으로 한다.
