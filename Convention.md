@@ -4,8 +4,9 @@
 - LAYOUTS :  WHAT_WHERE.XML / e.g. activity_main.xml
 - STRINGS : WHERE_DESCRIPTION / e.g. main_intro, all_done
 - DRAWABLES : WHERE_DESCRIPTION_SIZE / e.g. main_background
-- IDS : WHAT_WHERE_DESCRIPTION / e.g. linearylayout_main_framentcontainer
+- IDS : WHAT_WHERE_DESCRIPTION / e.g. linearylayout_main_fragmentcontainer
 - DIMENSIONS : WHAT_WHERE_DESCRIPTION_SIZE / e.g. keyline_all_text
+- Fagment는 PascalCase로 작성한다. / e.g BookFragment
 
 ### 변수명
 
